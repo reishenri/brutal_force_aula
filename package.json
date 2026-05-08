@@ -1,22 +1,22 @@
 {
   "name": "brutal_force_aula",
   "version": "1.0.0",
-  "description": "- no terminal: npm instal axios",
+  "description": "API REST com proteção contra brute force utilizando Express e Rate Limit",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Afonso-Lagedo/brutal_force_aula.git"
+    "url": "git+https://github.com/reishenri/brutal_force_aula.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/Afonso-Lagedo/brutal_force_aula/issues"
+    "url": "https://github.com/reishenri/brutal_force_aula/issues"
   },
-  "homepage": "https://github.com/Afonso-Lagedo/brutal_force_aula#readme",
+  "homepage": "https://github.com/reishenri/brutal_force_aula#readme",
   "dependencies": {
     "axios": "^1.16.0",
     "express": "^5.2.1",
